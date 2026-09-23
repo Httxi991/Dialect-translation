@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block layout %}
+<header class="mobile-header"><button id="drawer-open" class="icon-btn" aria-label="فتح القائمة" aria-expanded="false">☰</button><a class="brand" href="/mobile"><span class="brand-mark">ض</span><span>مُفصّح اللسان</span></a><button class="theme-toggle icon-btn" aria-label="تغيير المظهر">◐</button></header>
+<dialog id="drawer" class="drawer"><div class="row spread"><h2>مساحتك اللغوية</h2><button id="drawer-close" class="icon-btn" aria-label="إغلاق القائمة">×</button></div><nav aria-label="كل الأقسام">{% for id,label,icon in nav %}<button data-view="{{ id }}" class="nav-link"><span>{{ icon }}</span>{{ label }}</button>{% endfor %}</nav><a href="/desktop">افتح واجهة الكمبيوتر ↗</a><button id="install" class="quiet" hidden>تثبيت التطبيق ↓</button></dialog>
+<main id="workspace" tabindex="-1">{% include 'panels.html' %}</main>
+<nav class="bottom-nav" aria-label="التنقل السريع"><button data-view="translate"><span>✦</span>فصّحها</button><button data-view="quiz"><span>✓</span>تعلّم</button><button data-view="games"><span>◇</span>العب</button><button data-view="humaid"><span>✧</span>حميد</button><button data-view="profile"><span>◉</span>ملفي</button></nav>
+{% endblock %}

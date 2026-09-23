@@ -1,0 +1,23 @@
+{
+  "ai_mode": "injected fixture",
+  "checks": [
+    "desktop: all 12 navigation sections",
+    "desktop: translation, result, explanation, source, audio action state",
+    "desktop: theme persisted after reload",
+    "desktop: profile save and statistics",
+    "desktop: generated quiz submission and feedback (fixture)",
+    "desktop: three interactive games graded (fixture)",
+    "desktop: daily, expression, humor, literature, Humaid rendered (fixture)",
+    "desktop: reward redeem and equip (earned test points)",
+    "mobile: all 12 navigation sections",
+    "mobile: translation, result, explanation, source, audio action state",
+    "mobile: theme persisted after reload",
+    "mobile: profile save and statistics",
+    "mobile: generated quiz submission and feedback (fixture)",
+    "mobile: three interactive games graded (fixture)",
+    "mobile: daily, expression, humor, literature, Humaid rendered (fixture)",
+    "mobile: reward redeem and equip (earned test points)",
+    "mobile: 360px no horizontal overflow, all sections"
+  ],
+  "javascript_errors": []
+}

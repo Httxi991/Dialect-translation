@@ -1,0 +1,182 @@
+[
+  {
+    "name": "الإماراتية",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "أبوظبي",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "دبي",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "الشارقة",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "رأس الخيمة",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "الفجيرة",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "عجمان",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "أم القيوين",
+    "region": "الإمارات",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "السعودية العامة",
+    "region": "السعودية",
+    "local_group": "سعودي"
+  },
+  {
+    "name": "النجدية",
+    "region": "السعودية",
+    "local_group": "سعودي"
+  },
+  {
+    "name": "الحجازية",
+    "region": "السعودية",
+    "local_group": "سعودي"
+  },
+  {
+    "name": "الجنوبية",
+    "region": "السعودية",
+    "local_group": "سعودي"
+  },
+  {
+    "name": "الشرقية",
+    "region": "السعودية",
+    "local_group": "سعودي"
+  },
+  {
+    "name": "الكويتية",
+    "region": "الخليج",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "البحرينية",
+    "region": "الخليج",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "القطرية",
+    "region": "الخليج",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "العمانية",
+    "region": "الخليج",
+    "local_group": "إماراتي/خليجي"
+  },
+  {
+    "name": "العراقية",
+    "region": "العراق",
+    "local_group": null
+  },
+  {
+    "name": "البغدادية",
+    "region": "العراق",
+    "local_group": null
+  },
+  {
+    "name": "اليمنية",
+    "region": "اليمن",
+    "local_group": null
+  },
+  {
+    "name": "الصنعانية",
+    "region": "اليمن",
+    "local_group": null
+  },
+  {
+    "name": "الحضرمية",
+    "region": "اليمن",
+    "local_group": null
+  },
+  {
+    "name": "المصرية",
+    "region": "مصر",
+    "local_group": "مصري"
+  },
+  {
+    "name": "القاهرية",
+    "region": "مصر",
+    "local_group": "مصري"
+  },
+  {
+    "name": "الصعيدية",
+    "region": "مصر",
+    "local_group": "مصري"
+  },
+  {
+    "name": "الشامية",
+    "region": "بلاد الشام",
+    "local_group": "شامي"
+  },
+  {
+    "name": "السورية",
+    "region": "بلاد الشام",
+    "local_group": "شامي"
+  },
+  {
+    "name": "اللبنانية",
+    "region": "بلاد الشام",
+    "local_group": "شامي"
+  },
+  {
+    "name": "الفلسطينية",
+    "region": "بلاد الشام",
+    "local_group": "شامي"
+  },
+  {
+    "name": "الأردنية",
+    "region": "بلاد الشام",
+    "local_group": "شامي"
+  },
+  {
+    "name": "السودانية",
+    "region": "السودان",
+    "local_group": null
+  },
+  {
+    "name": "المغربية",
+    "region": "المغرب العربي",
+    "local_group": null
+  },
+  {
+    "name": "الجزائرية",
+    "region": "المغرب العربي",
+    "local_group": null
+  },
+  {
+    "name": "التونسية",
+    "region": "المغرب العربي",
+    "local_group": null
+  },
+  {
+    "name": "الليبية",
+    "region": "المغرب العربي",
+    "local_group": null
+  },
+  {
+    "name": "الموريتانية",
+    "region": "المغرب العربي",
+    "local_group": null
+  }
+]

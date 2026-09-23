@@ -1,0 +1,13 @@
+{% extends 'base.html' %}{% block layout %}
+<aside class="sidebar">
+<a href="/desktop" class="brand"><span class="brand-mark">ض</span><span>مُفصّح اللسان<small>مساحتك للغة أجمل</small></span></a>
+<span class="nav-caption">رحلتك مع الفصحى</span>
+<nav aria-label="التنقل الرئيسي">{% for id,label,icon in nav %}<button data-view="{{ id }}" class="nav-link"><span>{{ icon }}</span>{{ label }}</button>{% endfor %}</nav>
+<div class="sidebar-foot"><button class="theme-toggle quiet">◐ <span>تغيير المظهر</span></button><a href="/mobile">واجهة الهاتف ↗</a><p>كلمة اليوم… خطوة نحو الفصاحة.</p></div>
+</aside>
+<div class="desktop-shell">
+<header class="desktop-header"><div class="breadcrumb">مساحتك اللغوية <span>/</span> <strong id="page-label">التحويل</strong></div><div class="row"><span class="pill points-pill">✧ <b data-points>0</b> نقطة</span><button data-view="profile" class="profile-mini"><span data-avatar>🌿</span><span data-name>متعلّم جديد</span></button></div></header>
+<main id="workspace" tabindex="-1">{% include 'panels.html' %}</main>
+<footer class="desktop-footer">مُفصّح اللسان <span>يفصّح كلامك… ويُتمّم بيانك</span><button id="install" class="quiet" hidden>تثبيت التطبيق ↓</button></footer>
+</div>
+{% endblock %}

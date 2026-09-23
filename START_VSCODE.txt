@@ -1,0 +1,67 @@
+مُفصّح اللسان — Windows PowerShell / VS Code
+
+1) فك ضغط المشروع، ثم افتح مجلد mufassih في VS Code.
+   اختر Terminal > New Terminal، وتأكد أن الطرفية PowerShell
+   وأن app.py ظاهر في المجلد الحالي.
+   استخدم Python 3.11 أو أحدث (3.12 أو 3.13 مناسب).
+
+2) نفّذ الأوامر التالية بالترتيب:
+
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+code .env
+
+3) داخل .env ضع مفتاحك الحقيقي، ثم احفظ الملف:
+
+OPENAI_API_KEY=YOUR_KEY
+OPENAI_MODEL=gpt-5.6-luna
+
+   استبدل YOUR_KEY بمفتاحك. لا تشاركه ولا تضعه في ملفات الواجهة.
+   إذا تركت المفتاح فارغًا أو YOUR_KEY، سيعمل التحويل المحلي المحدود فقط.
+
+4) شغّل التطبيق:
+
+python -m uvicorn app:app --host 0.0.0.0 --port 8080 --reload
+
+5) افتح:
+
+http://localhost:8080
+http://localhost:8080/desktop
+http://localhost:8080/mobile
+
+6) من الهاتف على شبكة Wi-Fi نفسها:
+
+ipconfig
+
+   ابحث عن IPv4 Address الخاص بمحول Wi-Fi، مثل 192.168.1.10
+   افتح من الهاتف (استبدل العنوان بعنوان الكمبيوتر):
+
+http://192.168.1.10:8080
+
+   عند ظهور طلب جدار حماية Windows، اسمح بالشبكات الخاصة الموثوقة فقط.
+   PWA والإدخال الصوتي على الهاتف يحتاجان HTTPS؛ HTTP يكفي لتصفح الواجهة.
+
+7) لإيقاف الخادم:
+
+Ctrl+C
+
+   لإغلاق البيئة الافتراضية بعد الإيقاف:
+
+deactivate
+
+8) في مرات التشغيل اللاحقة:
+
+.\.venv\Scripts\Activate.ps1
+python -m uvicorn app:app --host 0.0.0.0 --port 8080 --reload
+
+إذا رفض PowerShell تفعيل البيئة، يمكن التشغيل مباشرة دون تغيير سياسة النظام:
+
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 0.0.0.0 --port 8080 --reload
+
+إذا أمر python غير معروف، جرّب py -3 بدل python لتكوين البيئة.
+إذا أمر code غير معروف، افتح .env من قائمة الملفات داخل VS Code.
+بعد تغيير .env، أوقف الخادم وشغله من جديد.

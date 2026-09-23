@@ -1,0 +1,22 @@
+{
+  "mode": "injected FakeAI; no real OpenAI calls",
+  "checks": [
+    "desktop: three expression styles, original, four-part rubric, rhetoric, no duplicate reward",
+    "desktop: humor process/example/generate tabs, descriptive humor, labeled alternative",
+    "desktop: typed literature, text type/tone, save original+rewrite, reopen both, safe title",
+    "desktop: TXT import, binary/empty/type/size/character errors, previous input kept, HTML stays text",
+    "desktop: literary generation retained, generated origin marked, copy/listen actions present",
+    "desktop: failure preserves input, no fake scores, button recovers",
+    "desktop: distinct statistics and legacy score group",
+    "desktop: light/dark RTL, navigation and no horizontal overflow at tested viewport",
+    "mobile: three expression styles, original, four-part rubric, rhetoric, no duplicate reward",
+    "mobile: humor process/example/generate tabs, descriptive humor, labeled alternative",
+    "mobile: typed literature, text type/tone, save original+rewrite, reopen both, safe title",
+    "mobile: TXT import, binary/empty/type/size/character errors, previous input kept, HTML stays text",
+    "mobile: literary generation retained, generated origin marked, copy/listen actions present",
+    "mobile: failure preserves input, no fake scores, button recovers",
+    "mobile: distinct statistics and legacy score group",
+    "mobile: light/dark RTL, navigation and no horizontal overflow at tested viewport"
+  ],
+  "javascript_errors": []
+}
