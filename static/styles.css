@@ -4,3 +4,10 @@
 .mobile .hero{margin-top:0}.mobile .hero h1{font-size:25px;line-height:1.5}.mobile .hero-art{width:76px;height:120px}.mobile .hero p{font-size:12px;line-height:1.7}.mobile .composer .field textarea{height:135px;min-height:110px;font-size:16px}.mobile .card-heading{margin-bottom:15px}.mobile .composer .selectors{margin:13px 0}.mobile .composer .segments{margin-bottom:14px}.chart-column svg{height:155px;width:100%;color:var(--primary)}
 /* Writing workspaces share the existing palette and both device shells. */
 .mode-tabs{display:flex;gap:8px;padding:6px;background:var(--soft);border:1px solid var(--line);border-radius:14px;margin-bottom:22px}.mode-tabs button{flex:1;min-height:48px;border-radius:10px;padding:9px 12px}.mode-tabs button[aria-selected=true]{background:var(--card);font-weight:700;color:var(--primary);box-shadow:var(--shadow)}.original-text{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px}.rubric-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.rubric-item{background:var(--soft);border-radius:12px;padding:13px;font-size:13px}.rubric-item p{font-size:12px;margin:5px 0 0}.writing-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.writing-stats .stat b{font-size:13px}.writing-stats .stat strong{font-size:25px}#save-literature-form{border-top:1px solid var(--line);padding-top:20px;margin-top:20px}#literature-file{max-width:100%;font-size:12px}#upload-status{margin:10px 0;color:var(--primary);overflow-wrap:anywhere}#expression-result,#humor-rewrite-result,#literature-refine-result{overflow-wrap:anywhere}.mobile .mode-tabs button{font-size:12px;padding:9px 6px}.mobile .rubric-grid,.mobile .writing-stats{grid-template-columns:1fr}.mobile #literature-library-panel .row{flex-wrap:wrap}[role=tabpanel] .two-col{align-items:start}
+
+/* Wrap long detected-dialect labels in the mobile translation result. */
+.mobile #translation-result .pill {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
